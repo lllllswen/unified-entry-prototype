@@ -2305,7 +2305,7 @@ modal.addEventListener('click',e=>{
  if(menu&&!menu.contains(e.target))menu.open=false
  else if(backdropStart&&outsideDialog(e))modal.close()
  backdropStart=false
-})
+},{capture:true})
 function genericTable(root,data,cols,onDetail,bulk=false){
  let rowsNow=data,number=1,size=10
  const checked=new Set()
